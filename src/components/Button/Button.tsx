@@ -23,7 +23,7 @@ const Button = ({
     return (
       <Link to={to} className={`button ${variant} ${className}`}>
         {children}
-        <ArrowRight />
+        <ArrowRight aria-hidden="true" />
       </Link>
     );
   }
@@ -36,7 +36,7 @@ const Button = ({
       disabled={disabled}
     >
       {children}
-      <ArrowRight />
+      <ArrowRight aria-hidden="true" />
     </button>
   );
 };
