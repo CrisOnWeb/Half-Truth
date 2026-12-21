@@ -30,6 +30,7 @@ const CaseTabs = ({ activeTab, setActiveTab }: CaseTabsProps) => {
     },
   ];
 
+  // Navegación por teclado
   const handleActionKeyDown = (
     event: React.KeyboardEvent<HTMLButtonElement>
   ) => {

@@ -1,0 +1,113 @@
+.detail {
+  &__tabs {
+    display: flex;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-inline: 6px;
+
+    @media (width > 768px) {
+      display: flex;
+    }
+  }
+
+  &__tab {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    min-width: 0;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    padding-inline: var(--space-md);
+    padding-block: var(--space-md);
+
+    font-family: var(--font-display);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text-muted);
+
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    transition: color 0.15s ease;
+
+    @media (width > 768px) {
+      min-width: 12rem;
+      min-height: 3rem;
+      margin-right: -0.25rem;
+      padding-inline: var(--space-xxxl);
+      padding-block: var(--space-md);
+      font-size: var(--font-size-lg);
+    }
+
+    /* Forma trapezoidal */
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-strong);
+      border-bottom: none;
+      border-radius: 6px 6px 0 0;
+
+      transform: perspective(14px) rotateX(1.6deg);
+      transform-origin: bottom;
+
+      transition:
+        background-color 0.15s ease,
+        border-color 0.15s ease;
+
+      @media (width > 768px) {
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        transform: perspective(20px) rotateX(1.8deg);
+      }
+    }
+
+    /* Hover */
+    &:hover:not(&--active) {
+      color: var(--color-text);
+
+      &::before {
+        background: var(--color-surface-raised);
+      }
+    }
+
+    /* Estado activo */
+    &--active {
+      z-index: 1;
+      color: var(--color-primary);
+      font-weight: 600;
+
+      &::before {
+        border-color: color-mix(
+          in oklab,
+          var(--color-primary) 70%,
+          transparent
+        );
+
+        background:
+          radial-gradient(
+            60% 50% at 50% 100%,
+            color-mix(in oklab, var(--color-primary) 18%, transparent),
+            transparent
+          ),
+          var(--color-surface);
+      }
+
+      /* Línea inferior de 2px */
+      &::after {
+        content: '';
+        position: absolute;
+        inset: auto 0 0;
+        height: 2px;
+        background: var(--color-primary);
+      }
+
+      /* Accesibilidad */
+      &:focus-visible {
+        outline-offset: -4px;
+      }
+    }
+  }
+}
