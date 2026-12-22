@@ -1,8 +1,8 @@
 import './CaseCard.scss';
 import { Link } from 'react-router-dom';
-import { cast } from '../../data/cast';
 import type { Case } from '../../data/types';
 import type { ElementType } from 'react';
+import { getCaseCharacters } from '../../utils/getCaseCharacters';
 import CharacterImage from '../CharacterImage/CharacterImage';
 import DifficultyBadge from '../DifficultyBadge/DifficultyBadge';
 import { ArrowRight } from 'lucide-react';
@@ -15,25 +15,7 @@ type CaseCardProps = {
 const CaseCard = ({ gameCase, headingLevel }: CaseCardProps) => {
   const Heading: ElementType = headingLevel;
 
-  const getCaseCharacters = () => {
-    const characterIds = gameCase.suspects.map(
-      (suspect) => suspect.characterId
-    );
-
-    if (gameCase.witnesses) {
-      gameCase.witnesses.forEach((witness) =>
-        characterIds.push(witness.characterId)
-      );
-    }
-
-    const characters = cast.filter((character) =>
-      characterIds.includes(character.id)
-    );
-
-    return characters;
-  };
-
-  const characters = getCaseCharacters();
+  const characters = getCaseCharacters(gameCase);
 
   return (
     <Link className="case-card" to={`/cases/${gameCase.id}`}>
