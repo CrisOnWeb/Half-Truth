@@ -5,6 +5,7 @@ import type { TabId } from './types';
 import './CaseDetailPage.scss';
 import CaseHeader from '../../components/CaseHeader/CaseHeader';
 import CaseTabs from '../../components/CaseTabs/CaseTabs';
+import CaseTabPanel from '../../components/CaseTabPanel/CaseTabPanel';
 
 const CaseDetailPage = () => {
   const [activeTab, setActiveTab] = useState<TabId>('overview');
@@ -24,6 +25,7 @@ const CaseDetailPage = () => {
           {/* Aquí incorporaremos CaseTabs y CaseTabPanel */}
           <section className="detail__tabs-section">
             <CaseTabs activeTab={activeTab} setActiveTab={setActiveTab} />
+            <CaseTabPanel activeTab={activeTab} currentCase={currentCase} />
           </section>
         </div>
       </div>
