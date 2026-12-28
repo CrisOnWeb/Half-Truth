@@ -41,6 +41,7 @@ export interface Case {
   teaser?: string;
   victim: string;
   location: string;
+  sceneImage: string;
   story: StoryBlock[];
   suspects: CharacterStatement[];
   witnesses?: CharacterStatement[];

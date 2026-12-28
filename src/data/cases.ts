@@ -1,4 +1,6 @@
 import type { Case } from './types';
+import case001Image from '../assets/images/cases/case-001.webp';
+import case002Image from '../assets/images/cases/case-002.webp';
 
 export const cases: Case[] = [
   {
@@ -10,6 +12,7 @@ export const cases: Case[] = [
     victim: 'c04',
 
     location: 'Galería de arte, NY',
+    sceneImage: case001Image,
 
     story: [
       {
@@ -222,6 +225,7 @@ export const cases: Case[] = [
     victim: 'c03',
 
     location: 'Residencia Valcárcel, España',
+    sceneImage: case002Image,
 
     story: [
       {
