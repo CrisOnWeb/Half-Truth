@@ -11,9 +11,96 @@ export const cases: Case[] = [
 
     location: 'Galería de arte, NY',
 
-    story:
-      'A las 22:30, durante la inauguración de su última exposición, la fotógrafa Nadia Kernes encontrada sin vida en la sala de descanso de la galería.\n\nNadia llevaba meses preparando una colección dedicada a la belleza de lo cotidiano. Fotografías de personas anónimas, pequeños gestos y momentos que normalmente pasan desapercibidos. Su intención era encontrar historias en personas que ni siquiera sabían que estaban siendo observadas.\n\nLa galería está situada en el centro de la ciudad. La zona pública consta de una amplia sala de exposición y unos baños. Al fondo hay una puerta que da acceso a la zona privada, donde se encuentran el despacho de Delia, la sala de descanso de Nadia, un pequeño almacén y el cuarto donde Karim guarda sus herramientas.\n\nPara acceder a esta zona desde la sala de exposición hace falta una tarjeta identificativa. Solo Delia, Nadia y Karim tienen una.\n\nExiste además una puerta trasera que comunica directamente la zona privada con la calle. Karim la utiliza habitualmente para sacar la basura y acceder al exterior durante sus descansos. La puerta debería permanecer cerrada, aunque el pestillo lleva tiempo dando problemas. Al abrirla produce un chirrido bastante característico.\n\nLa inauguración comienza a las 20:00 y la galería empieza a llenarse alrededor de las 20:30.\n\nA las 21:00, Nadia mantiene una fuerte discusión con Delia Costa, propietaria de la galería. Nadia le reprocha haber mantenido expuestas varias fotografías que había pedido retirar a última hora. Delia se niega a hacerlo: la galería atraviesa una situación económica delicada y necesita que la exposición sea un éxito.\n\nUna de las fotografías es especialmente problemática.\n\nEn primer plano aparece Kenji Sato, un hombre al que Nadia había fotografiado meses atrás en una cafetería. Al fondo aparecen una mujer y un hombre en actitud cariñosa.\n\nLa mujer es Nora Salvatierra, amiga de infancia de Nadia.\n\nKenji llega a la inauguración a las 21:37 acompañado de unos amigos y descubre por primera vez que aparece en una de las fotografías.\n\nA las 21:50 llegan Nora y su marido, Enrique Salvatierra.\n\nEnrique reconoce a Nora en la fotografía y, tras una discusión con ella, abandona la galería visiblemente enfadado. Nora sale detrás de él.\n\nNadia continúa atendiendo a los invitados.\n\nPoco antes de las 22:00, Nadia comunica a algunas personas que necesita descansar unos minutos y se dirige hacia la zona privada de la galería.\n\nA las 22:00 aproximadamente es vista con vida por última vez.\n\nLa policía sitúa la muerte entre las 22:00 y las 22:25.\n\nDurante ese intervalo, Karim se encuentra trabajando en distintas zonas de la galería.\n\nA las 22:25, Nora vuelve a entrar por la entrada principal. Está nerviosa y dice que ha regresado para hablar con Nadia.\n\nCinco minutos después, Karim se dirige hacia la zona privada para reponer las bebidas de la inauguración.\n\nAllí encuentra a Delia junto al cuerpo sin vida de Nadia.\n\nLa policía determina que tres personas presentes esa noche tenían motivos para ocultar información.',
-
+    story: [
+      {
+        type: 'paragraph',
+        text: 'A las 22:30, durante la inauguración de su última exposición, la fotógrafa Nadia Kernes fue encontrada sin vida en la sala de descanso de la galería.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nadia llevaba meses preparando una colección dedicada a la belleza de lo cotidiano. Fotografías de personas anónimas, pequeños gestos y momentos que normalmente pasan desapercibidos. Su intención era encontrar historias en personas que ni siquiera sabían que estaban siendo observadas.',
+      },
+      {
+        type: 'paragraph',
+        text: 'La galería está situada en el centro de la ciudad. La zona pública consta de una amplia sala de exposición y unos baños. Al fondo hay una puerta que da acceso a la zona privada, donde se encuentran el despacho de Delia, la sala de descanso de Nadia, un pequeño almacén y el cuarto donde Karim guarda sus herramientas.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Para acceder a esta zona desde la sala de exposición hace falta una tarjeta identificativa. Solo Delia, Nadia y Karim tienen una.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Existe además una puerta trasera que comunica directamente la zona privada con la calle. Karim la utiliza habitualmente para sacar la basura y acceder al exterior durante sus descansos. La puerta debería permanecer cerrada, aunque el pestillo lleva tiempo dando problemas. Al abrirla produce un chirrido bastante característico.',
+      },
+      {
+        type: 'paragraph',
+        text: 'La inauguración comienza a las 20:00 y la galería empieza a llenarse alrededor de las 20:30.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A las 21:00, Nadia mantiene una fuerte discusión con Delia Costa, propietaria de la galería. Nadia le reprocha haber mantenido expuestas varias fotografías que había pedido retirar a última hora. Delia se niega a hacerlo: la galería atraviesa una situación económica delicada y necesita que la exposición sea un éxito.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Una de las fotografías es especialmente problemática.',
+      },
+      {
+        type: 'paragraph',
+        text: 'En primer plano aparece Kenji Sato, un hombre al que Nadia había fotografiado meses atrás en una cafetería. Al fondo aparecen una mujer y un hombre en actitud cariñosa.',
+      },
+      {
+        type: 'paragraph',
+        text: 'La mujer es Nora Salvatierra, amiga de infancia de Nadia.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Kenji llega a la inauguración a las 21:37 acompañado de unos amigos y descubre por primera vez que aparece en una de las fotografías.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A las 21:50 llegan Nora y su marido, Enrique Salvatierra.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Enrique reconoce a Nora en la fotografía y, tras una discusión con ella, abandona la galería visiblemente enfadado. Nora sale detrás de él.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nadia continúa atendiendo a los invitados.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Poco antes de las 22:00, Nadia comunica a algunas personas que necesita descansar unos minutos y se dirige hacia la zona privada de la galería.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A las 22:00 aproximadamente es vista con vida por última vez.',
+      },
+      {
+        type: 'paragraph',
+        text: 'La policía sitúa la muerte entre las 22:00 y las 22:25.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Durante ese intervalo, Karim se encuentra trabajando en distintas zonas de la galería.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A las 22:25, Nora vuelve a entrar por la entrada principal. Está nerviosa y dice que ha regresado para hablar con Nadia.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Cinco minutos después, Karim se dirige hacia la zona privada para reponer las bebidas de la inauguración.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Allí encuentra a Delia junto al cuerpo sin vida de Nadia.',
+      },
+      {
+        type: 'highlight',
+        text: 'La policía determina que tres personas presentes esa noche tenían motivos para ocultar información.',
+      },
+    ],
     suspects: [
       {
         characterId: 'c23',
@@ -136,9 +223,24 @@ export const cases: Case[] = [
 
     location: 'Residencia Valcárcel, España',
 
-    story:
-      'Héctor Valcárcel ha aparecido muerto esta mañana en su despacho.\n\nLa noche anterior había reunido en su casa a cuatro personas muy cercanas a él: su hija, su sobrino, su esposa y su abogado.\n\nLos cuatro tenían motivos para odiarlo.\n\nLos cuatro tenían razones para desear su muerte.\n\nY los cuatro estuvieron presentes durante la última cena.\n\nTu objetivo es descubrir quién lo mató, no quién tenía motivos.\n\nTodos los tenían.',
-
+    story: [
+      {
+        type: 'paragraph',
+        text: 'Héctor Valcárcel ha aparecido muerto esta mañana en su despacho.',
+      },
+      {
+        type: 'paragraph',
+        text: 'La noche anterior había reunido en su casa a cuatro personas muy cercanas a él.',
+      },
+      {
+        type: 'highlight',
+        text: 'Los cuatro tenían motivos para odiarlo. Los cuatro tenían razones para desear su muerte.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Y los cuatro estuvieron presentes durante la última cena.',
+      },
+    ],
     suspects: [
       {
         characterId: 'c01',

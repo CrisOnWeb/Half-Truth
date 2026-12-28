@@ -1,5 +1,15 @@
 export type Difficulty = 'easy' | 'medium' | 'hard';
 
+export type StoryBlock =
+  | {
+      type: 'paragraph';
+      text: string;
+    }
+  | {
+      type: 'highlight';
+      text: string;
+    };
+
 export interface Character {
   id: string;
   name: string;
@@ -31,7 +41,7 @@ export interface Case {
   teaser?: string;
   victim: string;
   location: string;
-  story: string;
+  story: StoryBlock[];
   suspects: CharacterStatement[];
   witnesses?: CharacterStatement[];
   information: Information[];
