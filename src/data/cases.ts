@@ -238,11 +238,23 @@ export const cases: Case[] = [
       },
       {
         type: 'highlight',
-        text: 'Los cuatro tenían motivos para odiarlo. Los cuatro tenían razones para desear su muerte.',
+        text: 'Los cuatro tenían motivos para odiarlo.',
+      },
+      {
+        type: 'highlight',
+        text: 'Los cuatro tenían razones para desear su muerte.',
       },
       {
         type: 'paragraph',
         text: 'Y los cuatro estuvieron presentes durante la última cena.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Tu objetivo es descubrir quién lo mato, no quién tenía motivos.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Todos los tenían.',
       },
     ],
     suspects: [

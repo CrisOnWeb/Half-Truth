@@ -1,0 +1,17 @@
+.story-content {
+  width: 100%;
+  max-width: 48rem;
+
+  &__paragraph {
+    padding-block: var(--space-sm);
+    font-family: var(--font-body);
+    font-size: var(--font-size-md);
+    line-height: 1.6;
+  }
+
+  &__highlight {
+    color: var(--color-primary);
+    font-size: 105%;
+    font-weight: 600;
+  }
+}
